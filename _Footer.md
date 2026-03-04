@@ -1,1 +1,1 @@
-&copyright 2026 SheRock-ops
+@copyright 2026 SheRock-ops
